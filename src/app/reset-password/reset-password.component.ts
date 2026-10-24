@@ -1,6 +1,11 @@
-
 import { Component, ChangeDetectionStrategy, signal } from '@angular/core';
-import { FormField, FormRoot, email, form, required } from '@angular/forms/signals';
+import {
+  FormField,
+  FormRoot,
+  email,
+  form,
+  required,
+} from '@angular/forms/signals';
 
 import { MatButtonModule } from '@angular/material/button';
 import { MatCardModule } from '@angular/material/card';
@@ -28,8 +33,8 @@ import { AuthJwtAccountService } from '@myrmidon/auth-jwt-admin';
     MatIconModule,
     MatInputModule,
     MatProgressBarModule,
-    MatTooltipModule
-],
+    MatTooltipModule,
+  ],
 })
 export class ResetPasswordComponent {
   public readonly busy = signal<boolean>(false);
@@ -51,12 +56,12 @@ export class ResetPasswordComponent {
           return undefined;
         },
       },
-    }
+    },
   );
 
   constructor(
     private _snackbar: MatSnackBar,
-    private _accountService: AuthJwtAccountService
+    private _accountService: AuthJwtAccountService,
   ) {}
 
   public reset(): void {
