@@ -111,20 +111,21 @@
     "@myrmidon/cadmus-biblio-api": {
       "projectType": "library",
       "root": "projects/myrmidon/cadmus-biblio-api",
-      "sourceRoot": "projects/myrmidon/cadmus-biblio-api/src",
+      "sourceRoot": "projects/myrmidon/cadmus-biblio-api",
       "prefix": "biblio",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "options": {
-            "project": "projects/myrmidon/cadmus-biblio-api/ng-package.json"
+            "tsConfig": "projects/myrmidon/cadmus-biblio-api/tsconfig.lib.json",
+            "outputPath": "dist/myrmidon/cadmus-biblio-api"
           },
           "configurations": {
             "production": {
               "tsConfig": "projects/myrmidon/cadmus-biblio-api/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/myrmidon/cadmus-biblio-api/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
           "defaultConfiguration": "production"
@@ -144,20 +145,21 @@
     "@myrmidon/cadmus-biblio-core": {
       "projectType": "library",
       "root": "projects/myrmidon/cadmus-biblio-core",
-      "sourceRoot": "projects/myrmidon/cadmus-biblio-core/src",
+      "sourceRoot": "projects/myrmidon/cadmus-biblio-core",
       "prefix": "biblio",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "options": {
-            "project": "projects/myrmidon/cadmus-biblio-core/ng-package.json"
+            "tsConfig": "projects/myrmidon/cadmus-biblio-core/tsconfig.lib.json",
+            "outputPath": "dist/myrmidon/cadmus-biblio-core"
           },
           "configurations": {
             "production": {
               "tsConfig": "projects/myrmidon/cadmus-biblio-core/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/myrmidon/cadmus-biblio-core/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
           "defaultConfiguration": "production"
@@ -177,20 +179,21 @@
     "@myrmidon/cadmus-biblio-ui": {
       "projectType": "library",
       "root": "projects/myrmidon/cadmus-biblio-ui",
-      "sourceRoot": "projects/myrmidon/cadmus-biblio-ui/src",
+      "sourceRoot": "projects/myrmidon/cadmus-biblio-ui",
       "prefix": "biblio",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "options": {
-            "project": "projects/myrmidon/cadmus-biblio-ui/ng-package.json"
+            "tsConfig": "projects/myrmidon/cadmus-biblio-ui/tsconfig.lib.json",
+            "outputPath": "dist/myrmidon/cadmus-biblio-ui"
           },
           "configurations": {
             "production": {
               "tsConfig": "projects/myrmidon/cadmus-biblio-ui/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/myrmidon/cadmus-biblio-ui/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
           "defaultConfiguration": "production"
@@ -210,20 +213,21 @@
     "@myrmidon/cadmus-part-biblio-pg": {
       "projectType": "library",
       "root": "projects/myrmidon/cadmus-part-biblio-pg",
-      "sourceRoot": "projects/myrmidon/cadmus-part-biblio-pg/src",
+      "sourceRoot": "projects/myrmidon/cadmus-part-biblio-pg",
       "prefix": "biblio",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "options": {
-            "project": "projects/myrmidon/cadmus-part-biblio-pg/ng-package.json"
+            "tsConfig": "projects/myrmidon/cadmus-part-biblio-pg/tsconfig.lib.json",
+            "outputPath": "dist/myrmidon/cadmus-part-biblio-pg"
           },
           "configurations": {
             "production": {
               "tsConfig": "projects/myrmidon/cadmus-part-biblio-pg/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/myrmidon/cadmus-part-biblio-pg/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
           "defaultConfiguration": "production"
@@ -243,20 +247,21 @@
     "@myrmidon/cadmus-part-biblio-ui": {
       "projectType": "library",
       "root": "projects/myrmidon/cadmus-part-biblio-ui",
-      "sourceRoot": "projects/myrmidon/cadmus-part-biblio-ui/src",
+      "sourceRoot": "projects/myrmidon/cadmus-part-biblio-ui",
       "prefix": "biblio",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "options": {
-            "project": "projects/myrmidon/cadmus-part-biblio-ui/ng-package.json"
+            "tsConfig": "projects/myrmidon/cadmus-part-biblio-ui/tsconfig.lib.json",
+            "outputPath": "dist/myrmidon/cadmus-part-biblio-ui"
           },
           "configurations": {
             "production": {
               "tsConfig": "projects/myrmidon/cadmus-part-biblio-ui/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/myrmidon/cadmus-part-biblio-ui/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           },
           "defaultConfiguration": "production"

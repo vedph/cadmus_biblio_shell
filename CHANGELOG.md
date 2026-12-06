@@ -1,5 +1,8 @@
 # History
 
+- 2026-12-06:
+  - updated Angular and packages.
+  - removed deprecated Angular animations.
 - 2026-10-09:
   - app: new login page (from the Cadmus shell). Fixed `NG0100` (`ExpressionChangedAfterItHasBeenCheckedError` in `AppComponent`) on login: `AppComponent` kept the user, logged and item browsers state in plain fields set by subscriptions, which in a zoneless app do not trigger change detection; the next change detection (scheduled by the login page) did not refresh it, and the dev mode check found the changed values. They are now signals.
   - `@myrmidon/cadmus-biblio-ui`: `WorkFilterComponent.types` is now a signal, as it is set in an HTTP callback.

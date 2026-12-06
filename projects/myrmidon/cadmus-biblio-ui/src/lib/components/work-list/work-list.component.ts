@@ -17,13 +17,6 @@ import {
 } from '@angular/forms/signals';
 import { Clipboard } from '@angular/cdk/clipboard';
 import { ViewportScroller } from '@angular/common';
-import {
-  animate,
-  state,
-  style,
-  transition,
-  trigger,
-} from '@angular/animations';
 import { BehaviorSubject, Observable } from 'rxjs';
 import { debounceTime, take } from 'rxjs/operators';
 
@@ -121,13 +114,6 @@ function toEntries(draft: WorkListControls): WorkListEntry[] {
   selector: 'biblio-work-list',
   templateUrl: './work-list.component.html',
   styleUrls: ['./work-list.component.css'],
-  animations: [
-    trigger('drawer', [
-      state('closed', style({ height: 0, overflow: 'hidden' })),
-      state('open', style({ height: '300px', overflow: 'auto' })),
-      transition('closed <=> open', [animate('300ms ease-in')]),
-    ]),
-  ],
   changeDetection: ChangeDetectionStrategy.Eager,
   imports: [
     FormField,

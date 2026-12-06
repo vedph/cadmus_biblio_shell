@@ -1,6 +1,9 @@
 {
   "name": "@myrmidon/cadmus-biblio-core",
-  "version": "11.0.0",
+  "version": "11.0.1",
+  "exports": {
+    ".": "./src/public-api.ts"
+  },
   "description": "Cadmus - bibliographic API core",
   "keywords": [
     "Cadmus",
@@ -17,8 +20,5 @@
   "peerDependencies": {
     "@angular/common": "^22.0.2",
     "@angular/core": "^22.0.2"
-  },
-  "dependencies": {
-    "tslib": "^2.3.0"
   }
 }
